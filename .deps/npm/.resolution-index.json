@@ -1,0 +1,10 @@
+{
+  "SimpleStorage.sol": {
+    "__sources__": {
+      "SimpleStorage.sol": {
+        "content": "// SPDX-License-Identifier: GPL-3.0\r\npragma solidity >=0.4.16 <0.9.0;\r\n\r\ncontract SimpleStorage {\r\n\r\n    uint storedata;\r\n\r\n    function set(uint x) public {\r\n        storedata = x;\r\n    }\r\n\r\n    function get() public view returns (uint) {\r\n        return storedata;\r\n    }\r\n}",
+        "file": "SimpleStorage.sol"
+      }
+    }
+  }
+}
